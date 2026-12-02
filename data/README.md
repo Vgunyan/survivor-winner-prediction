@@ -1,7 +1,6 @@
 # Predicting the Winner of Survivor
 
-**Course:** Theory of Predictive Modeling  |  **Author:** *(your name)*  |  **Poster:** [`poster/`](poster/)
-
+Theory of Predictive Modeling  |  Veronica Gunyan |
 Predict, week by week, the probability that each remaining contestant wins a season of *Survivor* (US),
 using only what has happened on the show so far, and report how uncertain that probability is.
 
@@ -190,7 +189,6 @@ survivor-winner-prediction/
 ├── DATA.md                <- where to get the three csv files (not included)
 ├── .gitignore
 ├── figures/               <- example output plots used in this README
-└── poster/                <- the project poster
 ```
 
 ## 6. How to run
@@ -264,5 +262,4 @@ The 5%-95% ranges come from random draws, so they can change slightly from run t
   project using random forest and SVM models to predict who is invited back (about 81% accuracy), and an
   analysis by Jeff Pittman in SAS Viya reporting that idols played were the main factor in swinging jury votes.
 
-## 10. License
-*(Add a license of your choice, e.g. MIT, if you want others to reuse the code.)*
+
